@@ -1,6 +1,12 @@
+## 1.0.265.1
+- Nel singolo turno di consegna si imposta in minuti quanto prima passare al turno successivo. Se non lo cambi resta 60. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/delivery_shifts/#prossimo-turno" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
+
+## 1.0.265
+- Aggiunti i cross dei codici: da un codice ricambio si cercano gli equivalenti OE e aftermarket e si può sostituire il codice usato per prezzi e preventivi. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/cross_codici/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
+
 ## 1.0.264
-- Miglioramenti vari nella chat interna
-- Collaborazione tra stanze diverse
+- Miglioramenti vari nella chat interna. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/chat_interna/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
+- Collaborazione tra stanze diverse. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/chat_interna/#condivisione-di-un-ticket-con-unaltra-sede" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
 
 ## 1.0.263
 - Aggiunta la firma alle email. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/canale_email/#firma-della-casella" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
