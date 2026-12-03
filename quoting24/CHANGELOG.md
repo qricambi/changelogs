@@ -1,6 +1,7 @@
 ## 1.0.265.1
 - Miglioramenti nelle prestazioni
 - Nel singolo turno di consegna si imposta in minuti quanto prima passare al turno successivo. Se non lo cambi resta 60. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/delivery_shifts/#prossimo-turno" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
+- Aggiunte le categorie di prezzo: la ricerca ricambi mostra il prezzo di vendita della categoria del cliente. Le categorie arrivano da Qricambi e si assegnano ad aziende e contatti. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/categorie_prezzo/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
 
 ## 1.0.265
 - Aggiunti i cross dei codici: da un codice ricambio si cercano gli equivalenti OE e aftermarket e si può sostituire il codice usato per prezzi e preventivi. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/cross_codici/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
