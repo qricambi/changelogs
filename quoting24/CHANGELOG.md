@@ -1,3 +1,6 @@
+## 1.0.265.2
+- Nuova versione mobile
+
 ## 1.0.265.1
 - Miglioramenti nelle prestazioni
 - Nel singolo turno di consegna si imposta in minuti quanto prima passare al turno successivo. Se non lo cambi resta 60. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/delivery_shifts/#prossimo-turno" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
