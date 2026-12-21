@@ -1,3 +1,23 @@
+## 1.0.267.1
+- Aggiunta la possibilità di cercare su tutti i fornitori Qricambi, anche quelli non configurati nella stanza.
+- Aggiunta la marca nell’elenco dei codici dell’albero ricambi.
+- Migliorata la gestione dei nominativi della rubrica WhatsApp.
+
+## 1.0.267
+- Aggiunto il Taglio in fondo per dividere un ticket dopo l’ultimo messaggio.
+- Aggiunto l’inoltro nativo dei messaggi WhatsApp Web con etichetta «Inoltrato».
+- Semplificata la ricerca dei cross dei codici eliminando l’interruttore della marca.
+
+## 1.0.266.2
+- Ridotto il costo della ricerca per targa da 15 a 10 crediti.
+
+## 1.0.266.1
+- Corretto il problema delle foto HD ricevute due volte su WhatsApp.
+
+## 1.0.266
+- Aggiunta la possibilità di aggiornare i nominativi dei contatti dalla rubrica WhatsApp.
+- Corretto il riconoscimento dei nominativi nelle menzioni dei gruppi WhatsApp.
+
 ## 1.0.265.2
 - Nuova versione mobile
 
