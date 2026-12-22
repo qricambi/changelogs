@@ -1,3 +1,6 @@
+## 1.0.267.2
+- Abbiamo aggiunto la funzione Task. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/tasks/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
+
 ## 1.0.267.1
 - Aggiunta la possibilità di cercare su tutti i fornitori Qricambi, anche quelli non configurati nella stanza.
 - Aggiunta la marca nell’elenco dei codici dell’albero ricambi.
