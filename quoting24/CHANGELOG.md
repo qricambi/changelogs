@@ -1,3 +1,6 @@
+## 1.0.267.3
+- Abbiamo aggiunto le chat interne. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/chat_interna/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
+
 ## 1.0.267.2
 - Abbiamo aggiunto la funzione Task. Per ulteriori informazioni schiaccia <a href="https://wiki.quoting24.com/content/tasks/" target="_blank" rel="noopener noreferrer" style="color: #0066cc; text-decoration: underline;">qui</a>.
 
